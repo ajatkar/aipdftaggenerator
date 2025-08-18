@@ -1,0 +1,26 @@
+# Core backend
+fastapi
+uvicorn
+
+# PDF parsing
+PyPDF2
+PyMuPDF
+# Streamlit UI
+streamlit
+
+# API requests
+requests
+
+# LangGraph workflow
+langgraph
+langchain
+langchain-core
+langchain-groq
+
+# Groq SDK
+groq
+
+# Typing utilities
+pydantic
+typing_extensions
+
