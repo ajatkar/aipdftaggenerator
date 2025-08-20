@@ -13,7 +13,7 @@ PR_NUMBER = event["number"]
 API_BASE = "https://api.github.com"
 
 # -------- Config --------
-LLM_MODEL = os.getenv("LLM_MODEL", "mixtral-8x7b-32768")
+LLM_MODEL = os.getenv("LLM_MODEL", "gemma2-9b-it")
 REVIEW_MAX_TOKENS = int(os.getenv("REVIEW_MAX_TOKENS", "3000"))
 REVIEW_SEVERITY = os.getenv("REVIEW_SEVERITY", "medium")
 REVIEW_INCLUDE_TEST_HINTS = os.getenv("REVIEW_INCLUDE_TEST_HINTS", "true").lower() == "true"
