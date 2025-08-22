@@ -97,8 +97,7 @@ if uploaded_files and st.button("Analyze PDFs"):
 
                 st.write("Investment Tags:", investment_tags)
                 st.write("Keywords:", keywords)
-                #st.write(result["analysis"])
-                #st.write("amol")
+                
                 analysis = json.loads(result["analysis"])
                 if analysis.get("investmenttag"):
                     st.success("✅ This is a investmentrelated document")
